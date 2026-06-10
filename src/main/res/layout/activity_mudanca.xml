@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4F6F9">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbarMudanca"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:background="#4F46E5"
+        app:title="     📦 Mudança"
+        app:titleTextColor="#FFFFFF"
+        app:titleTextAppearance="@android:style/TextAppearance.Material.Widget.ActionBar.Title"
+        android:gravity="center_vertical"
+        app:layout_constraintTop_toTopOf="parent"/>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:fillViewport="true"
+        app:layout_constraintTop_toBottomOf="@id/toolbarMudanca"
+        app:layout_constraintBottom_toBottomOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="24dp"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="2dp"
+                app:cardBackgroundColor="#FFFFFF">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="24dp">
+
+                    <EditText
+                        android:id="@+id/etNumeroApartamento"
+                        android:layout_width="match_parent"
+                        android:layout_height="56dp"
+                        android:hint="Número do apartamento"
+                        android:inputType="number"
+                        android:background="@android:color/transparent"
+                        android:textColor="#1E293B"
+                        android:textColorHint="#64748B"
+                        android:textSize="18sp"
+                        android:fontFamily="sans-serif"/>
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:background="#CBD5E1"
+                        android:layout_marginTop="4dp"
+                        android:layout_marginBottom="16dp"/>
+
+                    <EditText
+                        android:id="@+id/etDataMudanca"
+                        android:layout_width="match_parent"
+                        android:layout_height="56dp"
+                        android:hint="Data da mudança (DD/MM/AAAA)"
+                        android:inputType="date"
+                        android:background="@android:color/transparent"
+                        android:textColor="#1E293B"
+                        android:textColorHint="#64748B"
+                        android:textSize="18sp"
+                        android:fontFamily="sans-serif"/>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="2dp"
+                app:cardBackgroundColor="#4F46E5"
+                android:layout_marginBottom="24dp">
+                <LinearLayout
+                    android:id="@+id/btnCadastrarMudanca"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:gravity="center"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:background="?android:attr/selectableItemBackground">
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Cadastrar Mudança"
+                        android:textColor="#FFFFFF"
+                        android:textSize="16sp"
+                        android:fontFamily="sans-serif-medium"/>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <TextView
+                android:id="@+id/tvFeedbackMudanca"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="✓ Cadastro realizado com sucesso"
+                android:textColor="#2E7D32"
+                android:textSize="15sp"
+                android:gravity="center"
+                android:fontFamily="sans-serif-medium"/>
+        </LinearLayout>
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

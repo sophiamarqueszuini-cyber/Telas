@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary_dark">#1A237E</color>
+    <color name="primary_accent">#3F51B5</color>
+    <color name="background_light">#F4F6F9</color>
+    <color name="text_main">#1E293B</color>
+    <color name="text_muted">#64748B</color>
+    <color name="success_green">#2E7D32</color>
+    <color name="error_red">#DC2626</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="button_accent">#4F46E5</color>
+</resources>
